@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net9.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+
+		<PackageId>com.cutoff.busstop</PackageId>
+		<Version>1.0.0</Version>
+		<Authors>CutoffSquire</Authors>
+		<Description>Bus stop management app</Description>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+		<PackageProjectUrl>http://sunmeat.site</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/sunmeat/catlib</RepositoryUrl>
+	</PropertyGroup>
+
+</Project>
